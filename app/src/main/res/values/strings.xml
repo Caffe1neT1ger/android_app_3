@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">app-3</string>
+    <string name="fragment2">Fragment 2</string>
+    <string name="fragment1">Fragment 1</string>
+
+    <string name="fr1_content">ИКТБ-48м</string>
+    <string name="fr2_content">
+        Калмыков Азамат\n
+        Пимашин Егор\n
+        Теряев Михаил\n
+    </string>
+</resources>
